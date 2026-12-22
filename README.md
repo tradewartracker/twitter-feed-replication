@@ -14,8 +14,10 @@ cd 2026-10-08-ssd-imports
 python make_charts.py
 ```
 
-All data is from the US Census Bureau (monthly merchandise trade by HTS10 and
-country) and is public domain. Code is MIT licensed (see `LICENSE`).
+Data is from the US Census Bureau (monthly merchandise trade by HTS10 and
+country), except the `2026-12-17-bls-import-prices` package, which uses import
+price indexes from the US Bureau of Labor Statistics. Both are public domain.
+Code is MIT licensed (see `LICENSE`).
 
 ## Posts
 
@@ -37,4 +39,5 @@ country) and is public domain. Code is MIT licensed (see `LICENSE`).
 | 2026-11-15 | [`2026-11-15-hockey-equipment-tariffs`](2026-11-15-hockey-equipment-tariffs/) | Hockey sticks, skates and gear under the Section 338 tariffs on Canada: the effective tariff rate on imports from China and from Canada, and imports from each as an index (2024 = 100) and as a 3-month average in dollars ([post 1](https://x.com/tradewartracker/status/2122014721947644031), [post 2](https://x.com/tradewartracker/status/2122014724636528686)) |
 | 2026-11-16 | [`2026-11-16-servers-price-vs-quantity`](2026-11-16-servers-price-vs-quantity/) | US imports of servers (HS 847150), price or quantity: value, units and unit value from all sources (index, 2023 = 100, 3-month averages), and the unit value from Mexico, Taiwan and Thailand ([post 1](https://x.com/tradewartracker/status/2122384532565561369), [post 2](https://x.com/tradewartracker/status/2122384535077712192)) |
 | 2026-11-17 | [`2026-11-17-asean-trade-deficit`](2026-11-17-asean-trade-deficit/) | The US goods trade deficit with ASEAN vs China, monthly; the effective tariff rate on imports from each; and the deficit with ASEAN next to the part of it that is AI-related products ([post 1](https://x.com/tradewartracker/status/2122717495887090143), [post 2](https://x.com/tradewartracker/status/2122717499485524214), [post 3](https://x.com/tradewartracker/status/2122717503122260126)) |
+| 2026-12-17 | [`2026-12-17-bls-import-prices`](2026-12-17-bls-import-prices/) | US import prices from the Bureau of Labor Statistics (2024 = 100): all imports excluding petroleum, capital goods with and without computers and semiconductors, computers and semiconductors, and prices by origin for chips and electronic components (NAICS 3344) and all electronics (NAICS 334) ([post 1](https://x.com/tradewartracker/status/2133592460182147256), [post 2](https://x.com/tradewartracker/status/2133592463512408335), [post 3](https://x.com/tradewartracker/status/2133592466020307420), [post 4](https://x.com/tradewartracker/status/2133603026762170454)) |
 | 2026-12-22 | [`2026-12-22-artificial-christmas-trees`](2026-12-22-artificial-christmas-trees/) | US imports of artificial Christmas trees (HS 9505.10.40.10, 9505.10.50.10): the number of trees, cumulative by calendar year from 2023 to 2026, and the effective tariff rate on them from all sources and from China ([post](https://x.com/tradewartracker/status/2135452778864496676)) |
